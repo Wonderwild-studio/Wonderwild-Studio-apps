@@ -1,0 +1,17 @@
+{
+  "name": "wonderwild-studio",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "start": "node server.js",
+    "test": "node scripts/test-preview.js && node --test scripts/test-recruitment.js",
+    "art": "node scripts/create-art.js",
+    "db:setup": "node backend/setup.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "pg": "^8.23.1"
+  }
+}

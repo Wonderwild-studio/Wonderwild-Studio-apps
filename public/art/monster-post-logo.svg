@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 160">
+ <defs>
+  <linearGradient id="gold" x2="0" y2="1"><stop stop-color="#fff1cc"/><stop offset=".55" stop-color="#f3c991"/><stop offset="1" stop-color="#d79b69"/></linearGradient>
+ </defs>
+ <g fill="#221c39" stroke="#b39ae6" stroke-width="2">
+  <path d="M16 46 Q210 12 404 46 L390 103 Q210 139 30 103Z"/>
+  <path d="M153 107 Q210 118 267 107 L250 143 210 153 170 143Z"/>
+ </g>
+ <path d="m210 2 5 13 14 5-14 5-5 14-5-14-14-5 14-5Z" fill="#d5c0ff"/>
+ <g text-anchor="middle" font-family="Georgia,serif" font-weight="bold" stroke="#30223a" stroke-width="5" paint-order="stroke">
+  <text x="210" y="85" font-size="60" letter-spacing="-3" fill="url(#gold)">MONSTER</text>
+  <text x="210" y="132" font-size="43" letter-spacing="3" fill="url(#gold)">POST</text>
+ </g>
+</svg>

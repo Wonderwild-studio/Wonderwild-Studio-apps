@@ -1,0 +1,165 @@
+[
+  {
+    "slug": "helper",
+    "kind": "staff",
+    "name": "Helper",
+    "dept": "Community Team",
+    "icon": "helper",
+    "questions": [
+      "Discord username.",
+      "Roblox username.",
+      "Age range.",
+      "Previous moderation or community experience.",
+      "Why do you want to become a Helper?",
+      "How would you handle someone repeatedly breaking server rules?",
+      "How would you handle a disagreement between two members?",
+      "What would you do if you did not know how to answer a question?",
+      "Availability and timezone."
+    ],
+    "desc": "Helpers support the Wonderwild Studio community by assisting members, answering questions and helping maintain a welcoming and respectful environment.",
+    "duties": [
+      "Help members with questions and problems.",
+      "Direct members to appropriate channels and resources.",
+      "Report rule violations to the staff team.",
+      "Maintain a friendly and respectful environment.",
+      "Assist staff when necessary."
+    ]
+  },
+  {
+    "slug": "event-host",
+    "kind": "staff",
+    "name": "Event Host",
+    "dept": "Events Team",
+    "icon": "event",
+    "questions": [
+      "Discord username.",
+      "Roblox username.",
+      "Previous event-hosting experience.",
+      "What types of events would you like to host?",
+      "How would you handle disruptive participants?",
+      "How would you keep an event entertaining?",
+      "Describe one original event idea for Wonderwild Studio.",
+      "Availability and timezone."
+    ],
+    "desc": "Event Hosts organise and host community events, competitions, activities and giveaways for Wonderwild Studio.",
+    "duties": [
+      "Host community events.",
+      "Organise competitions and activities.",
+      "Interact with participants.",
+      "Keep events organised and enjoyable.",
+      "Coordinate with the Event Host Manager.",
+      "Follow event guidelines."
+    ]
+  },
+  {
+    "slug": "tester",
+    "kind": "interest",
+    "name": "Tester",
+    "dept": "Quality Assurance",
+    "icon": "tester",
+    "label": "Interest applications",
+    "selection": "QA Leads review interest applications and make the final selection. Applying does not grant the Tester role or guarantee selection.",
+    "desc": "Testers help identify, reproduce and report gameplay bugs in Monster Post, providing feedback on updates and features.",
+    "duties": [
+      "Test new updates and features.",
+      "Identify bugs and unexpected behaviour.",
+      "Submit clear and detailed gameplay bug reports.",
+      "Provide gameplay feedback.",
+      "Follow testing instructions.",
+      "Communicate findings with QA Leads."
+    ],
+    "questions": [
+      "Discord username.",
+      "Roblox username.",
+      "Previous testing or QA experience.",
+      "Have you tested Roblox games before?",
+      "How would you explain and report a bug?",
+      "What would you do if you discovered a major gameplay issue?",
+      "What makes a useful and detailed bug report?",
+      "Availability and timezone."
+    ]
+  },
+  {
+    "slug": "content-creator",
+    "kind": "staff",
+    "name": "Content Creator",
+    "dept": "Content Creation",
+    "icon": "creator",
+    "questions": [
+      "Discord username.",
+      "Roblox username.",
+      "Which platforms do you create content for?",
+      "What type of content do you specialise in?",
+      "Links to previous content.",
+      "What editing software or tools do you use?",
+      "Why do you want to become an official Content Creator?",
+      "How frequently can you create content?",
+      "What content ideas would you bring to Monster Post?"
+    ],
+    "desc": "Content Creators promote Monster Post and Wonderwild Studio through engaging videos, edits, showcases and other social media content.",
+    "duties": [
+      "Create content related to Monster Post.",
+      "Produce promotional videos, edits and showcases.",
+      "Help increase awareness of the game.",
+      "Follow studio branding and creative direction.",
+      "Collaborate with the Content Creator Manager."
+    ]
+  },
+  {
+    "slug": "artist",
+    "kind": "interest",
+    "questions": [
+      "Discord username.",
+      "Roblox username.",
+      "What type of artwork do you specialise in?",
+      "Which software or tools do you use?",
+      "Provide links to your portfolio or previous artwork.",
+      "What inspires your artwork?",
+      "Why would you like to become an official Monster Post Artist?",
+      "Would you be interested in participating in art showcases or community projects?"
+    ],
+    "name": "Artist",
+    "dept": "Artist Community",
+    "icon": "artist",
+    "label": "Fan Artist community",
+    "selection": "The Artist Manager reviews applications and selects new Fan Artists. Applying does not grant the Artist role or guarantee selection.",
+    "desc": "Artists contribute original artwork inspired by Monster Post, including its creatures, characters, environments and overall universe.",
+    "duties": [
+      "Create original Monster Post-inspired artwork.",
+      "Share artwork for community showcases.",
+      "Follow the game’s general creative direction.",
+      "Respect intellectual property and artistic ownership.",
+      "Collaborate with the Artist Manager.",
+      "Participate in art-related community activities."
+    ]
+  },
+  {
+    "slug": "partner",
+    "kind": "partnership",
+    "name": "Partner",
+    "dept": "Partnerships",
+    "icon": "partner",
+    "label": "Partnership request",
+    "selection": "For community representatives seeking an official partnership. Authorised management reviews requests. Applying does not establish a partnership or grant a staff role.",
+    "desc": "Partners represent communities seeking an official partnership with Wonderwild Studio.",
+    "duties": [
+      "Represent their community professionally.",
+      "Maintain communication between both communities.",
+      "Help coordinate partnership announcements.",
+      "Follow partnership requirements and guidelines.",
+      "Maintain a respectful and mutually beneficial relationship."
+    ],
+    "questions": [
+      "Discord username.",
+      "Roblox username.",
+      "Name of the community or server you represent.",
+      "Discord server invitation or relevant community link.",
+      "What is your role in that community?",
+      "Approximate community size.",
+      "What does your community focus on?",
+      "Why would you like to partner with Wonderwild Studio?",
+      "What could both communities offer each other?",
+      "Additional information."
+    ]
+  }
+]
